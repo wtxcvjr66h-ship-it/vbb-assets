@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CE Holdings LLC//VBB Webinar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART:20260410T000000Z
+DTEND:20260410T013000Z
+SUMMARY:Veteran Business Blueprint Live Training
+DESCRIPTION:Free live training with Daniel Freeman\, founder of the Veteran Business Blueprint.\n\nJoin at: https://us05web.zoom.us/j/81028287291
+LOCATION:https://us05web.zoom.us/j/81028287291
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
